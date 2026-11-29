@@ -11,6 +11,7 @@
 
 <p align="center">
   Construcción de sistemas funcionales con código limpio, bases de datos relacionales y soluciones escalables.
+  Top 10 finalist Hackathon Innova 2026.
 </p>
 
 ---
